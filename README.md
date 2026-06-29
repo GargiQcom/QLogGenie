@@ -121,6 +121,12 @@ Linux/macOS
 source venv/bin/activate
 ```
 
+Install Qgenie SDK
+
+```bash
+pip install qgenie-sdk -i https://devpi.qualcomm.com/qcom/dev/+simple --trusted-host devpi.qualcomm.com
+```
+
 Install dependencies
 
 ```bash
